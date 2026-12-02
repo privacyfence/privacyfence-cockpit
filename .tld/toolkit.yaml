@@ -1,5 +1,8 @@
-# devflow toolkit profile (andras-tkcs/claude-toolkit). verify.* mirrors docs/coding-guidelines.md#definition-of-done:
-# change both together. The toolkit comes from the Claude Project's plugins.
+# verify.* mirrors docs/coding-guidelines.md#definition-of-done: change both together.
+
+tld:
+  version: ">=2.0,<3"
+  extends: privacyfence/.github/tld/profile-base.yaml@5515f5de81e9ea9161fe3967e70d46bc46697b3e  # v1
 
 project:
   name: PrivacyFence Cockpit
@@ -14,9 +17,7 @@ docs:
 
 git:
   main_branch: main
-  branch_pattern: "<type>/<kebab-case>"
   branch_types: [feature, fix, chore, tests]
-  merge_style: merge-commit
 
 verify:
   fast:

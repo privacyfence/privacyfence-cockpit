@@ -11,7 +11,7 @@
 
 ## Definition of done
 
-Run these from the repository root; all must pass (`/dod` runs them from `.claude/toolkit.yaml`, and
+Run these from the repository root; all must pass (`/dod` runs them from `.tld/toolkit.yaml`, and
 `tests.yml` runs them in CI on Python 3.12 and 3.13):
 
 ```bash
