@@ -12,7 +12,7 @@ lives in the ordinary docs:
 ## Commands and skills
 
 `/make-plan`, `/implement` and `/dod` come from the claude-toolkit plugins (devflow). The project
-facts they use are in [`.claude/toolkit.yaml`](.claude/toolkit.yaml).
+facts they use are in [`.tld/toolkit.yaml`](.tld/toolkit.yaml).
 
 ## Cloud sessions
 
